@@ -18,8 +18,10 @@ body {
 .modal {
   background: white;
   width: 480px;
+  padding: 8px;
   border-radius: 10px;
   box-shadow: 2px 4px 16px rgba(0,0,0,.2);
+  display: flex;
 }
 
 .icon {
@@ -33,6 +35,7 @@ body {
   display: flex;
   align-items: center;
   justify-content: center;
+  flex-shrink: 0;
 }
 
 .close-button {
@@ -66,4 +69,34 @@ button.cancel {
   background: white;
   border: 1px solid #ddd;
   color: royalblue;
+}
+
+.small-container {
+  display: flex;
+  align-items: stretch;
+  margin: 0 8px 0 0;
+}
+
+.big-container {
+  display: flex;
+  flex-flow: wrap column;
+  gap: 8px;
+}
+
+.top-part {
+  display: flex;
+  font-weight: bold;
+  font-size: 20px;
+  justify-content: space-between;
+}
+
+.the-rest {
+  display: flex;
+  flex-flow: wrap;
+  row-gap: 8px;
+  column-gap: 4px;
+}
+
+.text {
+  font-size: 16px;
 }
